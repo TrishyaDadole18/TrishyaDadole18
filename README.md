@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Trishya Sofia Marie B. Dadole! 👋
 
-<!--
-**TrishyaDadole18/TrishyaDadole18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate IT student at Xavier University - Ateneo de Cagayan, driven by a strong sense of determination to pursue the field of technology and contribute to its everyday growth. I consistently work hard in my studies, constantly learning new skills and pushing myself to grow — not just for my own future, but to show that women are just as capable in the tech industry. I believe that representation matters, and I want to be part of the change that makes the field more inclusive and welcoming for other women who share the same passion for technology.
+![<TrishyaDadole18>'s Stats](https://github-readme-stats.vercel.app/api?TrishyaDadole18=<TrishyaDadole18>&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 I'm currently pursuing my Bachelor's Degree in Information Technology at Xavier University - Ateneo de Cagayan
+- 🌱 I’m currently learning HTML and Python
+- 📫 How to reach me: trishyasmdadole@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,git,github,vscode)](https://skillicons.dev)
+
+## 🌱 Currently Exploring
+- 🚀 Learning Full Stack Web Development
+
+## 🏆 Achievements
+- 🌟 Completed Git & GitHub Setup 2026
+- 🔭 Learned the basics of HTML
+
+Thanks for stopping by!

@@ -17,5 +17,6 @@ I am a passionate IT student at Xavier University - Ateneo de Cagayan, driven by
 ## 🏆 Achievements
 - 🌟 Completed Git & GitHub Setup 2026
 - 🔭 Learned the basics of HTML
+- 🧘‍♀️ Organizing an event for Women TechMakers
 
 Thanks for stopping by!

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="author" content="TrishyaDadole">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Card</title>
+    <link rel="stylesheet" href="valentines.css">
+</head>
+
+<body>
+    <div class="card">
+        <!-- Penguin GIF -->
+        <div class="heart-container">
+            <img src="https://i.pinimg.com/originals/f3/09/04/f3090404ad9752ad096358e2190efcf4.gif" alt="Penguin"
+                class="penguin-gif">
+        </div>
+
+        <!-- Question 1 -->
+        <div class="question active" id="q1">
+            <h1 class="message">Will you be my Valentine? 💝</h1>
+            <div class="btn-container">
+                <button class="btn" onclick="nextQuestion(true, 1)">Yes!</button>
+                <div class="no-btn-container">
+                    <button class="btn no" onmouseover="dodgeNo()" onclick="handleNo()">No</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question" id="q2">
+            <h1 class="message">Would you like to spend the day with me?</h1>
+            <div class="btn-container">
+                <button class="btn" onclick="nextQuestion(true, 2)">Of course!</button>
+                <div class="no-btn-container">
+                    <button class="btn no" onmouseover="dodgeNo()" onclick="handleNo()">No way</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question" id="q3">
+            <h1 class="message">You sure?</h1>
+            <div class="btn-container">
+                <button class="btn" onclick="nextQuestion(true, 3)">Come here!</button>
+                <div class="no-btn-container">
+                    <button class="btn no" onmouseover="dodgeNo()" onclick="handleNo()">Nope</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Message -->
+        <div class="question" id="final">
+            <h1 class="message">Happy Hearts Day ❤️ <br> Let's make the best out of this day!</h1>
+        </div>
+
+        <!-- Rejection -->
+        <div class="question" id="rejected">
+            <h1 class="message">😢 But... but... please?</h1>
+            <div class="btn-container">
+                <button class="btn" onclick="resetQuestions()">Ok, let me try again</button>
+            </div>
+        </div>
+
+        <!-- Floating hearts animation -->
+        <div class="floating-hearts"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="valentines.js"></script>
+</body>
+
+</html>
+
+<!--
+Reflection:
+1. What AI tool did I use? I used chatgpt to help me with my project. I had help from a template here in CodePen as well but I incorporated my wants as well.
+2. How did it help me? It helped me a lot in organizing my ideas because my first output become very messy where in elements are not supposed to be where they are.
+3. What did I modify or improve? I changed the plain pink background to heart patterns and I changed the gif heart to the penguin gif that it has now.
+4. What did I learn from this activity? I learned more about CSS and JavaScript and its ability to bring life to html. I
+-->

@@ -75,20 +75,46 @@ article {
     margin-bottom: 20px;
 }
 
-.book-info p {
-    font-size: 0.95rem;
-    line-height: 1.6;
+.activities-container {
+    display: block;
+}
+
+.activities-info {
+    flex: 1;
+}
+
+.activities-info h3 {
+    margin-top: 0;
+    color: #5d4037;
+}
+
+.activities-info h3+p {
+    color: #7a6050;
+    font-size: 0.9rem;
+    margin-top: 0;
+}
+
+.activities-info h3~h4 {
+    color: #8b6040;
+    margin-top: 10px;
+}
+
+aside h3 {
+    color: #5d4037;
 }
 
 .book-container {
     display: flex;
     gap: 20px;
+    align-items: flex-start;
 }
 
 .book-container img {
     width: 120px;
     border-radius: 4px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
 .book-info {
@@ -111,8 +137,9 @@ article {
     margin-top: 10px;
 }
 
-aside h3 {
-    color: #5d4037;
+.book-info p {
+    font-size: 0.95rem;
+    line-height: 1.6;
 }
 
 footer {
@@ -128,12 +155,24 @@ footer {
         flex-direction: column;
     }
 
-    .book-container {
+    .activities-container {
         flex-direction: column;
         align-items: center;
     }
 
-    .book-container img {
+    .activities-container img {
         max-width: 200px;
     }
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #824242;
+    color: #F7F3EC;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    margin: 1rem;
+    transition: background 0.2s;
 }

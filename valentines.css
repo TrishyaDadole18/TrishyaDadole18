@@ -196,3 +196,15 @@ body {
     display: none;
     fill: #666;
 }
+
+.returnbtn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #69180e;
+    color: #F7F3EC;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.85rem;
+    border-radius: 6px;
+    margin: 1rem;
+    transition: background 0.2s;
+}
